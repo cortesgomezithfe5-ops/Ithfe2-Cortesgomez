@@ -1,0 +1,6 @@
+{
+  "name": "BuscaMini — YouTube Mini y Google Sin Cuenta",
+  "description": "Portal ultrarrápido de YouTube Mini y buscador Google sin cuenta, compatible con Android 4.4.2 KitKat y computadoras antiguas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
